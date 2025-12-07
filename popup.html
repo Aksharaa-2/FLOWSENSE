@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>FlowSense</title>
+<style>
+body{font-family:sans-serif;min-width:360px;padding:10px;}
+textarea{width:100%;height:120px;}
+.box{background:#f4f4f4;padding:8px;border-radius:6px;white-space:pre-wrap;}
+</style>
+</head>
+<body>
+<h2>FlowSense</h2>
+<textarea id="inputText" placeholder="Paste or get selection"></textarea>
+<br><br>
+<button id="getSel">Use Page Selection</button>
+<button id="sumBtn">Summarize</button>
+<h3>Summary</h3>
+<div id="summary" class="box"></div>
+<h3>Concepts</h3>
+<div id="concepts" class="box"></div>
+<h3>Flowchart</h3>
+<div id="flowchart" class="box"></div>
+
+<script src="utils.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
